@@ -11,7 +11,7 @@ As we all know that batch programming is basically **CUI [Character user interfa
 # CREATE A SIMPLE MOVING OBJECT IN CMD – TRICK
 Displaying a moving object in **CMD** would be fascinating, and accomplishing that in **BATCH programming** may be quite a challenge. So we turn our obstacles into opportunities and our problems into possibilities! There is no inbuilt utility that enable us to toggle the User Input caret coordinates in CMD. Which means, we can’t run **‘gotoxy(5,6)’** like we would in C or CPP. So we need to come up with a new strategy to accomplish our goal.
 
-![Here we see the animation (in a low FPS GIF)](https://i1.wp.com/www.thebateam.org/wp-content/uploads/2020/03/Moving-an-Object-in-CMD.gif?w=600&ssl=1)
+*[Archived image (Here we see the animation (in a low FPS GIF)) formerly on retired thebateam.org - batch-man.com is the next generation of the TheBATeam project]*
 
 In this notepad script, I did the following:
 I simply left **y** lines empty for Y – coordinate and filled **x** spaces to show move object to a particular location on the screen – Which gives me a utility like **‘Gotoxy(x,y)’** in batch.
@@ -21,4 +21,4 @@ E.g: If I have to go to the co-ordinate (5,5), then simply I will leave 4 empty 
 And, put 4 spaces before the character to be printed (as width of character is '1'). 
 So,we'll reach to the point 5,5 Indirectly. 
 ```
-[Read Full Article](https://www.thebateam.org/2019/03/simple-animation-in-cmd-console-intermediate/)
+[Read Full Article](https://batch-man.com) *(Note: thebateam.org is retired; batch-man.com is the next generation of the TheBATeam project and is actively managed)*
